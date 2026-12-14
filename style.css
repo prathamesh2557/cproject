@@ -1,0 +1,6 @@
+window { background-color: #f2f6f8; color: #203745; }
+#heading { font-size: 26px; font-weight: bold; color: #126b70; }
+button { padding: 8px 14px; border-radius: 7px; }
+entry { padding: 8px; border-radius: 7px; }
+treeview { background-color: white; color: #203745; }
+treeview:selected { background-color: #126b70; color: white; }

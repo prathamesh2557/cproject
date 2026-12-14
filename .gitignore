@@ -1,0 +1,8 @@
+cat > .gitignore <<'EOF'
+caredesk
+caredesk.exe
+*.o
+*.db
+*.db-*
+.DS_Store
+EOF
